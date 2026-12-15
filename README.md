@@ -4,12 +4,6 @@
 
 A two-page Power BI dashboard comparing registered nurse (RN) staffing, pay, hospital admissions, inflow and outflow in Prince Edward Island, Nova Scotia, New Brunswick, and Newfoundland and Labrador. It uses public data only.
 
-![Page 1: workload and pay](images/page1.png)
-
-![Page 2: RN supply, inflow and outflow](images/page2.png)
-
-[View the full dashboard as a PDF](atlantic_rn_dashboard.pdf)
-
 ## Key findings
 
 - **PEI lost its advantage in keeping RNs.** Outflow jumped from 6.2% in 2022 to 9.7% in 2023, catching up with Nova Scotia (9.5%) and New Brunswick (9.7%).
